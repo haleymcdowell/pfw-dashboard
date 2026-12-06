@@ -43,6 +43,18 @@ species_data_df <- map_dfr(species_data, ~ as_tibble(.x))
 ```
 
 ```{r, obtaincity}
+cat("\n========== GITHUB DEBUG ==========\n")
+
+cat("Current date:", as.character(Sys.Date()), "\n")
+cat("Current time:", as.character(Sys.time()), "\n")
+cat("Number of rows:", nrow(species_data_df), "\n")
+cat("Column names:\n")
+print(names(species_data_df))
+
+cat("Latitude present:", "lat" %in% names(species_data_df), "\n")
+cat("Longitude present:", "lng" %in% names(species_data_df), "\n")
+
+cat("=================================\n")
 
 # Reverse geocode to obtain the city from the latitude/longitude coordinates.
 loc_city <- species_data_df |> 
