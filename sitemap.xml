@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://haleymcdowell.github.io/pfw-dashboard/notable_obs.html</loc>
-    <lastmod>2026-12-15T19:57:15.038Z</lastmod>
-  </url>
-  <url>
     <loc>https://haleymcdowell.github.io/pfw-dashboard/index.html</loc>
-    <lastmod>2026-12-15T19:57:15.038Z</lastmod>
-  </url>
-  <url>
-    <loc>https://haleymcdowell.github.io/pfw-dashboard/dashboard.html</loc>
-    <lastmod>2026-12-15T19:57:15.038Z</lastmod>
-  </url>
-  <url>
-    <loc>https://haleymcdowell.github.io/pfw-dashboard/species_data.html</loc>
-    <lastmod>2026-12-15T19:57:15.039Z</lastmod>
+    <lastmod>2026-12-16T12:00:28.466Z</lastmod>
   </url>
   <url>
     <loc>https://haleymcdowell.github.io/pfw-dashboard/hotspots.html</loc>
-    <lastmod>2026-12-15T19:57:15.038Z</lastmod>
+    <lastmod>2026-12-16T12:00:28.466Z</lastmod>
+  </url>
+  <url>
+    <loc>https://haleymcdowell.github.io/pfw-dashboard/notable_obs.html</loc>
+    <lastmod>2026-12-16T12:00:28.466Z</lastmod>
+  </url>
+  <url>
+    <loc>https://haleymcdowell.github.io/pfw-dashboard/dashboard.html</loc>
+    <lastmod>2026-12-16T12:00:28.466Z</lastmod>
+  </url>
+  <url>
+    <loc>https://haleymcdowell.github.io/pfw-dashboard/species_data.html</loc>
+    <lastmod>2026-12-16T12:00:28.468Z</lastmod>
   </url>
 </urlset>
